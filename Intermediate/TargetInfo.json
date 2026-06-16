@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "CH4SP2PROJECT",
+			"Path": "..\\Source\\CH4SP2PROJECT.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "CH4SP2PROJECTEditor",
+			"Path": "..\\Source\\CH4SP2PROJECTEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

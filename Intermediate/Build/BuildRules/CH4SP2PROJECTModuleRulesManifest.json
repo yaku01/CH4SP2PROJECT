@@ -1,0 +1,10 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\asnsu\\Desktop\\CH4_SP2PROJECT\\CH4SP2PROJECT\\Source\\CH4SP2PROJECT\\CH4SP2PROJECT.Build.cs",
+		"C:\\Users\\asnsu\\Desktop\\CH4_SP2PROJECT\\CH4SP2PROJECT\\Source\\Test\\Test.Build.cs",
+		"C:\\Users\\asnsu\\Desktop\\CH4_SP2PROJECT\\CH4SP2PROJECT\\Plugins\\Temporary\\Source\\Temporary\\Temporary.Build.cs",
+		"C:\\Users\\asnsu\\Desktop\\CH4_SP2PROJECT\\CH4SP2PROJECT\\Source\\CH4SP2PROJECT.Target.cs",
+		"C:\\Users\\asnsu\\Desktop\\CH4_SP2PROJECT\\CH4SP2PROJECT\\Source\\CH4SP2PROJECTEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}
